@@ -6,3 +6,8 @@
 But how do we make new page? [[new_page|page]]
 
 
+    class something(object):
+
+<
+***
+>
